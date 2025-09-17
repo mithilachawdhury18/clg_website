@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+mkc.edu.bd	TRUE	/	FALSE	1999999999	ays_show_popup_only_once_1	Demo%20Title
+mkc.edu.bd	TRUE	/	FALSE	1999999999	wordpress_test_cookie	WP%20Cookie%20check
+
